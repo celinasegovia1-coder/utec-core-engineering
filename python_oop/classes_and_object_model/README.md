@@ -12,3 +12,4 @@ Ejercicios para aprender a crear clases en Python, sus atributos, métodos y val
 - `5-square.py`: clase Square con el método my_print() que dibuja el cuadrado con #.
 - `6-square.py`: clase Square con posición y __str__ para imprimirla con print().
 - `1-rectangle.py`: clase Rectangle con width y height privados, con getters y setters que validan los valores.
+- `2-rectangle.py`: clase Rectangle con los métodos area() y perimeter().
