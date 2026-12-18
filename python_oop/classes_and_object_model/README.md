@@ -9,3 +9,4 @@ Ejercicios para aprender a crear clases en Python, sus atributos, métodos y val
 - `2-square.py`: clase Square que valida que size sea un entero mayor o igual a 0.
 - `3-square.py`: clase Square con el método area() que devuelve el área.
 - `4-square.py`: clase Square con getter y setter para size, que valida el valor al asignarlo.
+- `5-square.py`: clase Square con el método my_print() que dibuja el cuadrado con #.
