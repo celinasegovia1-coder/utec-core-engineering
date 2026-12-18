@@ -1,0 +1,7 @@
+# Python - Manejo de excepciones
+
+Ejercicios sobre cómo manejar errores en tiempo de ejecución en Python usando try / except, tipos de excepción específicos, else, finally y el lanzamiento de excepciones.
+
+## Archivos
+
+- `safe_print_list.py`: imprime los primeros x elementos de una lista y devuelve cuántos imprimió, sin romperse si x es mayor que la lista.
