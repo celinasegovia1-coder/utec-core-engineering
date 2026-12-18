@@ -5,3 +5,4 @@ Ejercicios para aprender a crear clases en Python, sus atributos, métodos y val
 ## Archivos
 
 - `0-square.py`: define una clase Square vacía.
+- `1-square.py`: clase Square con un atributo privado size que se define al crear el objeto.
